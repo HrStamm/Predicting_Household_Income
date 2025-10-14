@@ -5,7 +5,7 @@ This repository contains the code and reports for **Project 1 & 2** in *02450 Ma
 **Author:**  
 - Valdemar Stamm Kristensen (s244742)  
 
-**Study line:** Artificial Intelligence and Data  
+**Study line:** Artificial Intelligence and Data 
 
 ---
 
